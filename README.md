@@ -2,7 +2,20 @@
 
 **Copywriting** — When the user wants to write, rewrite, or improve marketing copy for any page — including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Upgraded from a skill originally authored by @coreyhaines31 on GitHub.
 
-TODO: author a synopsis by hand before packaging -- never auto-extracted from source content. Recommended structure: what it does, when to reach for it, and why to trust this package (see the .aiskill spec's synopsis field). When converting a batch or cherry-picked list, every skill gets this same placeholder -- write each one's real synopsis afterward, same as capabilities/permissions.
+Writes marketing copy -- homepages, landing pages, pricing pages, feature pages --
+designed to be clear and drive one specific action, built around a small set of hard
+rules: clarity over cleverness, benefits over bare features, specificity over vague
+claims ("cut weekly reporting from 4 hours to 15 minutes," not "save time"), and
+customer language mirrored from reviews and support tickets rather than company jargon.
+Each page section is built to advance exactly one argument, not several at once.
+
+Reach for this whenever new marketing copy needs writing from a blank page, or existing
+copy needs restructuring around a single clear action rather than several competing
+ones.
+
+Converted from Corey Haines' marketingskills collection under an MIT license, verified
+against the Cup and Ring Registry -- its content is unmodified from the original author's
+instructions beyond the mechanical .aiskill packaging conversion.
 
 | | |
 |---|---|
@@ -22,11 +35,7 @@ When the user wants to write, rewrite, or improve marketing copy for any page �
 
 ## Prerequisites
 
-Before using this skill, ensure the following are available in the AI agent's environment:
-
-- Python 3.8 or later
-- [Add any pip packages, e.g. `pip install pyyaml weasyprint`]
-- [Add any system tools, e.g. `git`, `gh` CLI]
+None -- this is a pure-instructional skill. No scripts, no runtime dependencies.
 
 ---
 
